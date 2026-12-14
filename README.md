@@ -7,6 +7,14 @@ Full-stack React + FastAPI prototype for:
 4. Displaying the result on an operational dashboard.
 5. Ranking candidate vessels using a transparent AIS correlation score.
 
+## you access this project via internet using this portal:
+
+open: 
+
+https://oil-spill-system.vercel.app/
+
+# or if you wanna download this project use the instructions given below 
+
 ## Existing model used
 
 The backend is wired to the POSEatSea SAR checkpoint:
